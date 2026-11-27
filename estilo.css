@@ -1,0 +1,303 @@
+/* Base visual comum: dimensões, tipografia e cores da aplicação */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 20px;
+    background: #f3f6fb;
+    color: #263248;
+    font-family: Arial, sans-serif;
+}
+
+/* Largura e alinhamento do conteúdo principal das páginas internas */
+.page {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho com título, saudação e ação de sair */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 28px;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 8px 28px rgba(35, 53, 83, 0.08);
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.welcome {
+    margin: 6px 0 0;
+    color: #68758a;
+}
+
+/* Formato comum dos links de ação e dos botões do menu */
+.logout,
+.nav-link {
+    display: inline-block;
+    padding: 11px 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Destaque visual para o link de sair */
+.logout {
+    background: #fff0ef;
+    color: #bd4038;
+}
+
+/* Organização em duas colunas: menu lateral e conteúdo */
+.layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 22px;
+    margin-top: 22px;
+}
+
+/* Cartões do menu lateral e da área principal */
+.sidebar,
+.content {
+    padding: 26px;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 8px 28px rgba(35, 53, 83, 0.08);
+}
+
+/* Título do menu lateral */
+.sidebar h2 {
+    margin: 0 0 16px;
+    font-size: 16px;
+    color: #68758a;
+}
+
+/* Link de navegação no menu lateral */
+.nav-link {
+    display: block;
+    background: #eef4ff;
+    color: #315da8;
+}
+
+/* Título e texto da área de conteúdo */
+.content h2 {
+    margin-top: 0;
+    font-size: 23px;
+}
+
+.content p {
+    margin-bottom: 0;
+    color: #68758a;
+    line-height: 1.7;
+}
+
+/* Texto introdutório do formulário de cadastro */
+.intro {
+    margin: 0 0 24px;
+    color: #68758a;
+    line-height: 1.7;
+}
+
+/* Organização visual dos campos de cadastro */
+.user-form {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+    align-items: end;
+    gap: 14px;
+    padding: 20px;
+    background: #f6f8fc;
+    border: 1px solid #e6ebf3;
+    border-radius: 16px;
+}
+
+/* Rótulos dos campos do formulário */
+.field label {
+    display: block;
+    margin-bottom: 7px;
+    color: #536178;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Campos de texto, senha e data/hora */
+input[type="text"],
+input[type="password"],
+input[type="datetime-local"] {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #d5ddea;
+    border-radius: 10px;
+    background: #fff;
+    color: #263248;
+    font: inherit;
+}
+
+/* Botões de envio dos formulários */
+input[type="submit"] {
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 10px;
+    background: #315da8;
+    color: #fff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Espaçamento do bloco que contém a lista de usuários */
+.records {
+    margin-top: 26px;
+}
+
+.records h3 {
+    margin: 0 0 12px;
+}
+
+/* Contêiner rolável e bordas arredondadas das tabelas */
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid #e6ebf3;
+    border-radius: 14px;
+}
+
+/* Dimensões e alinhamento padrão das tabelas */
+table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+/* Espaçamento e divisórias das células das tabelas */
+th,
+td {
+    padding: 11px;
+    border-bottom: 1px solid #e9edf4;
+    text-align: left;
+}
+
+/* Cabeçalho das tabelas */
+th {
+    background: #f6f8fc;
+    color: #536178;
+    font-size: 13px;
+}
+
+/* Remove a divisória inferior da última linha */
+tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Tamanho dos botões de edição e exclusão na tabela */
+td input[type="submit"] {
+    padding: 8px 10px;
+}
+
+/* Estilo exclusivo para a tabela da tela principal */
+.tabela-agendamentos {
+    width: 100%;
+    min-width: auto; /* Remove a barra de rolagem horizontal */
+    border-collapse: collapse;
+    margin-top: 15px;
+    border: 1px solid #cbd5e1;
+}
+
+.tabela-agendamentos th,
+.tabela-agendamentos td {
+    padding: 12px 16px;
+    text-align: left;
+    border: 1px solid #cbd5e1; /* Coloca bordas visíveis em todas as células */
+}
+
+.tabela-agendamentos th {
+    background-color: #f1f5f9;
+    font-weight: bold;
+}
+
+/* Página de login: centralização do cartão na tela */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Título da página de login */
+.login-page h2 {
+    width: 100%;
+    max-width: 420px;
+    margin: 0;
+    padding: 26px 28px 0;
+    background: #fff;
+    border-radius: 22px 22px 0 0;
+    box-shadow: 0 8px 28px rgba(35, 53, 83, 0.08);
+    font-size: 23px;
+}
+
+/* Cartão do formulário de login */
+.login-page form {
+    width: 100%;
+    max-width: 420px;
+    padding: 22px 28px 28px;
+    background: #fff;
+    border-radius: 0 0 22px 22px;
+    box-shadow: 0 8px 28px rgba(35, 53, 83, 0.08);
+    line-height: 2.4;
+}
+
+/* Campos e botão do formulário de login */
+.login-page input[type="text"],
+.login-page input[type="password"] {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.login-page input[type="submit"] {
+    margin-top: 8px;
+}
+
+/* Ajustes de navegação e formulários para telas menores */
+@media (max-width: 760px) {
+    .user-form {
+        grid-template-columns: 1fr;
+    }
+
+    .content,
+    .sidebar {
+        padding: 20px;
+    }
+}
+
+/* Empilha o menu e o conteúdo */
+@media (max-width: 640px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .topbar h1 {
+        font-size: 20px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .login-page {
+        padding: 18px 12px;
+    }
+}
